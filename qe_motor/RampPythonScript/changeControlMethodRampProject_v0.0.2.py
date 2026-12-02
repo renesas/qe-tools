@@ -461,41 +461,99 @@ def main():
             # Handle Shunt Types Properties
             for shuntType in shuntTypes:
                 if selectedShuntType and shuntType["shuntTypeId"] == selectedShuntType:
-
                     shuntTypeModules = shuntType["moduleConfigs"]
-                    for shuntTypeModule in shuntTypeModules:
+
+                    # First filter out module configurations for other sensor types.
+                    applicableModules = []
+                    for originalIndex, moduleConfig in enumerate(shuntTypeModules):
+                        moduleId = moduleConfig["moduleId"]
+                        applicableSensorTypeId = getApplicableSensorTypeId(moduleConfig)
+                        if not isSensorSpecificModuleApplicable(moduleConfig):
+                            print("\t" + "Skipping sensor-specific module config: " + moduleId
+                                  + ", applicableSensorTypeId=" + str(applicableSensorTypeId)
+                                  + ", selectedSensorType=" + str(selectedSensorType))
+                            continue
+                        applicableModules.append((originalIndex, moduleConfig))
+
+                    # Calculate the module depth from parentModuleId relationships.
+                    # Configurations without a parent are depth 0. A child is one level
+                    # deeper than its parent. The original JSON order is retained for ties.
+                    configuredModuleIds = {
+                        moduleConfig["moduleId"]
+                        for _, moduleConfig in applicableModules
+                    }
+                    depthCache = {}
+
+                    def getModuleConfigDepth(moduleConfig, visiting=None):
+                        key = id(moduleConfig)
+                        if key in depthCache:
+                            return depthCache[key]
+                        if visiting is None:
+                            visiting = set()
+                        if key in visiting:
+                            raise ValueError("Cyclic parentModuleId dependency: " + moduleConfig["moduleId"])
+                        visiting.add(key)
+                        parentModuleId = moduleConfig.get("parentModuleId")
+                        if not parentModuleId or parentModuleId not in configuredModuleIds:
+                            depth = 0
+                        else:
+                            parentDepths = [
+                                getModuleConfigDepth(parentConfig, visiting.copy())
+                                for _, parentConfig in applicableModules
+                                if parentConfig["moduleId"] == parentModuleId
+                            ]
+                            depth = (min(parentDepths) + 1) if parentDepths else 0
+                        depthCache[key] = depth
+                        return depth
+
+                    deleteModules = []
+                    createOrUpdateModules = []
+                    for originalIndex, moduleConfig in applicableModules:
+                        operation = moduleConfig.get("operation", "createOrUpdate")
+                        item = (getModuleConfigDepth(moduleConfig), originalIndex, moduleConfig)
+                        if operation == "delete":
+                            deleteModules.append(item)
+                        elif operation == "createOrUpdate":
+                            createOrUpdateModules.append(item)
+                        else:
+                            raise ValueError("Unsupported operation: " + str(operation))
+
+                    # Delete children before parents. For equal depths, preserve JSON order.
+                    deleteModules.sort(key=lambda item: (-item[0], item[1]))
+                    for _, _, shuntTypeModule in deleteModules:
                         shuntTypeModuleId = shuntTypeModule["moduleId"]
                         shuntTypeParentModuleId = shuntTypeModule.get("parentModuleId")
                         shuntTypeInterfaceId = shuntTypeModule.get("interfaceId")
-                        applicableSensorTypeId = getApplicableSensorTypeId(shuntTypeModule)
-                        if not isSensorSpecificModuleApplicable(shuntTypeModule):
-                            print("\t" + "Skipping sensor-specific module config: " + shuntTypeModuleId + ", applicableSensorTypeId=" + str(applicableSensorTypeId) + ", selectedSensorType=" + str(selectedSensorType))
-                            continue
-
-                        # Delete stack from thread
-                        operation = shuntTypeModule.get(
-                            "operation",
-                            "createOrUpdate"
+                        if shuntTypeParentModuleId is None or shuntTypeInterfaceId is None:
+                            raise ValueError("delete requires parentModuleId and interfaceId: " + shuntTypeModuleId)
+                        deleteSucceeded = deleteStackWithParent(
+                            projectConfig,
+                            stackModule,
+                            shuntTypeParentModuleId,
+                            shuntTypeInterfaceId,
+                            shuntTypeModuleId
                         )
-                        if operation == "delete":
-                            deleteSucceeded = deleteStackWithParent(
-                                projectConfig,
-                                stackModule,
-                                shuntTypeParentModuleId,
-                                shuntTypeInterfaceId,
-                                shuntTypeModuleId
-                            )
-                            if not deleteSucceeded:
-                                print("[ERROR] Failed to delete module: " + shuntTypeModuleId)
-                                return FAIL_EXIT_CODE
-                            continue
+                        if not deleteSucceeded:
+                            print("[ERROR] Failed to delete module: " + shuntTypeModuleId)
+                            return FAIL_EXIT_CODE
 
-                        # Create or get expected stack from thread
+                    # Create/update parents before children. For equal depths, preserve JSON order.
+                    createOrUpdateModules.sort(key=lambda item: (item[0], item[1]))
+                    for _, _, shuntTypeModule in createOrUpdateModules:
+                        shuntTypeModuleId = shuntTypeModule["moduleId"]
+                        shuntTypeParentModuleId = shuntTypeModule.get("parentModuleId")
+                        shuntTypeInterfaceId = shuntTypeModule.get("interfaceId")
+
                         if shuntTypeParentModuleId is None and shuntTypeInterfaceId is None:
                             stack = createStack(projectConfig, shuntTypeModuleId, stackModule)
                         elif shuntTypeParentModuleId is not None and shuntTypeInterfaceId is not None:
-                            stack = createStackWithParent(projectConfig, shuntTypeModuleId, stackModule,
-                                                          shuntTypeParentModuleId, shuntTypeInterfaceId)
+                            stack = createStackWithParent(
+                                projectConfig,
+                                shuntTypeModuleId,
+                                stackModule,
+                                shuntTypeParentModuleId,
+                                shuntTypeInterfaceId
+                            )
                         else:
                             raise ValueError("parentModuleId and interfaceId must be specified together: " + shuntTypeModuleId)
 
@@ -506,15 +564,18 @@ def main():
                             print('\t' + f'Warning: failed to create or find an FSP stack for {shuntTypeModuleId}')
                             continue
 
-                        # Set property to stack
-                        shuntTypeModuleIdProperties = shuntTypeModule["properties"]
-                        for shuntTypeModuleProperty in shuntTypeModuleIdProperties:
+                        for shuntTypeModuleProperty in shuntTypeModule["properties"]:
                             shuntTypeModulePropertyId = shuntTypeModuleProperty["propertyId"]
                             shuntTypeModulePropertyValue = shuntTypeModuleProperty.get("value")
                             shuntTypeModulePropertyIncludeValue = shuntTypeModuleProperty.get("includeValue")
                             shuntTypeModulePropertyExcludeValue = shuntTypeModuleProperty.get("excludeValue")
-                            setModuleProperty(stack, shuntTypeModulePropertyId, shuntTypeModulePropertyValue,
-                                              shuntTypeModulePropertyIncludeValue, shuntTypeModulePropertyExcludeValue)
+                            setModuleProperty(
+                                stack,
+                                shuntTypeModulePropertyId,
+                                shuntTypeModulePropertyValue,
+                                shuntTypeModulePropertyIncludeValue,
+                                shuntTypeModulePropertyExcludeValue
+                            )
 
         projectConfig.save()
         return SUCCESS_EXIT_CODE
