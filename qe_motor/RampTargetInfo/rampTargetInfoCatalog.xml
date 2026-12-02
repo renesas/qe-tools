@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <RampTargetCatalog>
     <Info>
+        <SupportedFspVersion>6.7.0</SupportedFspVersion>
+        <Url>https://raw.githubusercontent.com/renesas/qe-tools/refs/heads/main/qe_motor/RampTargetInfo/rampTargetInfo_fsp6.7.0_v0.0.1.json</Url>
+    </Info>
+    <Info>
         <SupportedFspVersion>6.6.0</SupportedFspVersion>
         <Url>https://raw.githubusercontent.com/renesas/qe-tools/refs/heads/main/qe_motor/RampTargetInfo/rampTargetInfo_fsp6.6.0_v0.0.1.json</Url>
     </Info>
