@@ -37,6 +37,24 @@
           "scriptUrl": "https://raw.githubusercontent.com/renesas/qe-tools/refs/heads/main/qe_motor/RampPythonScript/changeControlMethodRampProject_v0.0.2.py"
         }
       ]
+    },
+    {
+      "algorithmModuleId": "module.middleware.motor_algorithm_on_motor_120deg_hall",
+      "propertyInfos": [
+        {
+          "propertyInfoUrl": "https://raw.githubusercontent.com/renesas/qe-tools/refs/heads/main/qe_motor/RampPropertyInfo/rampPropertyInfo_120Hall_fsp6.7.0_v0.0.1.json",
+          "scriptUrl": "https://raw.githubusercontent.com/renesas/qe-tools/refs/heads/main/qe_motor/RampPythonScript/changeControlMethodRampProject_v0.0.2.py"
+        }
+      ]
+    },
+    {
+      "algorithmModuleId": "module.middleware.motor_algorithm_on_motor_120deg_sensorless",
+      "propertyInfos": [
+        {
+          "propertyInfoUrl": "https://raw.githubusercontent.com/renesas/qe-tools/refs/heads/main/qe_motor/RampPropertyInfo/rampPropertyInfo_120Sensorless_fsp6.7.0_v0.0.1.json",
+          "scriptUrl": "https://raw.githubusercontent.com/renesas/qe-tools/refs/heads/main/qe_motor/RampPythonScript/changeControlMethodRampProject_v0.0.2.py"
+        }
+      ]
     }
   ],
   "variantInfoUrl": "https://raw.githubusercontent.com/renesas/qe-tools/refs/heads/main/qe_motor/RampVariantInfo/rampVariantInfo_v0.0.1.json"
