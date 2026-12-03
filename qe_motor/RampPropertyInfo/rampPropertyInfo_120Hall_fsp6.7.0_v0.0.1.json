@@ -1,10 +1,21 @@
 {
   "deviceData": {
-    "RA6T2": {
+    "RA2T1": {
       "motorControlModuleId": "module.middleware.motor_on_motor_control",
       "motorTunerModuleId": "module.middleware.motor_tuner_on_motor_tuner_pm",
       "deviceSensorTypes": [
-        { "sensorTypeId": "120-degree conduction control with Hall sensor" }
+        {
+          "sensorTypeId": "120-degree conduction control with Hall sensor"
+        }
+      ]
+    },
+    "RA4T1": {
+      "motorControlModuleId": "module.middleware.motor_on_motor_control",
+      "motorTunerModuleId": "module.middleware.motor_tuner_on_motor_tuner_pm",
+      "deviceSensorTypes": [
+        {
+          "sensorTypeId": "120-degree conduction control with Hall sensor"
+        }
       ]
     }
   }
