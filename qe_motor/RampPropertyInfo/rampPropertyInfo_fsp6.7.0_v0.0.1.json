@@ -14,7 +14,7 @@
       },
       "deviceSensorTypes": [
         {
-          "sensorTypeId": "Sensorless Vector Control",
+          "sensorTypeId": "Vector Control with Sensorless BEMF Observer",
           "sensorModuleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
           "moduleConfigs": [
             {
@@ -77,7 +77,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.ol_id_up_step",
@@ -179,7 +179,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc2",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "operation": "createOrUpdate",
               "properties": []
             },
@@ -465,7 +465,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.ol_id_up_step",
@@ -567,7 +567,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc2",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "operation": "delete",
               "properties": []
             },
@@ -722,7 +722,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.ol_id_up_step",
@@ -824,7 +824,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc2",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "operation": "delete",
               "properties": []
             },
@@ -987,7 +987,7 @@
       },
       "deviceSensorTypes": [
         {
-          "sensorTypeId": "Sensorless Vector Control",
+          "sensorTypeId": "Vector Control with Sensorless BEMF Observer",
           "sensorModuleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
           "moduleConfigs": [
             {
@@ -1041,7 +1041,7 @@
           ]
         },
         {
-          "sensorTypeId": "Vector Control with AFO sensors",
+          "sensorTypeId": "Vector Control with Sensorless Adaptive Flux Observer",
           "sensorModuleId": "module.middleware.motor_sensor_on_motor_sensor_afo",
           "moduleConfigs": [
             {
@@ -1068,7 +1068,7 @@
           ]
         },
         {
-          "sensorTypeId": "Vector Control with HFI sensors",
+          "sensorTypeId": "Vector Control with Sensorless HFI + BEMF Observer",
           "sensorModuleId": "module.middleware.motor_sensor_on_motor_sensor_bemf_hfi",
           "moduleConfigs": [
             {
@@ -1104,7 +1104,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.f4_id_down_speed_rpm",
@@ -1124,7 +1124,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_afo",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with AFO sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless Adaptive Flux Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.name",
@@ -1270,7 +1270,7 @@
             },
             {
               "moduleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_algorithm.pwm_carrier_period",
@@ -1458,7 +1458,7 @@
             },
             {
               "moduleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
-              "applicableSensorTypeId": "Vector Control with AFO sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless Adaptive Flux Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_algorithm.pwm_carrier_period",
@@ -1552,7 +1552,7 @@
             },
             {
               "moduleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_hal_driver.shunt",
@@ -1588,7 +1588,7 @@
             },
             {
               "moduleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
-              "applicableSensorTypeId": "Vector Control with AFO sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless Adaptive Flux Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_hal_driver.shunt",
@@ -1606,7 +1606,7 @@
             },
             {
               "moduleId": "module.driver.adc_on_adc_b",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.driver.adc.scan_end_ipl_group_0",
@@ -1756,7 +1756,7 @@
             },
             {
               "moduleId": "module.driver.adc_on_adc_b",
-              "applicableSensorTypeId": "Vector Control with AFO sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless Adaptive Flux Observer",
               "properties": [
                 {
                   "propertyId": "module.driver.adc.scan_end_ipl_group_0",
@@ -1831,7 +1831,7 @@
             },
             {
               "moduleId": "module.driver.three_phase_on_gpt_three_phase",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.driver.three_phase.mode",
@@ -1859,7 +1859,7 @@
             },
             {
               "moduleId": "module.driver.three_phase_on_gpt_three_phase",
-              "applicableSensorTypeId": "Vector Control with AFO sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless Adaptive Flux Observer",
               "properties": [
                 {
                   "propertyId": "module.driver.three_phase.mode",
@@ -1875,7 +1875,7 @@
               "moduleId": "module.driver.timer_on_gpt",
               "parentModuleId": "module.driver.three_phase_on_gpt_three_phase",
               "interfaceId": "module.driver.three_phase.requires.gpt_u",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.driver.timer.gtior.custom_waveform_enable",
@@ -1943,7 +1943,7 @@
               "moduleId": "module.driver.timer_on_gpt",
               "parentModuleId": "module.driver.three_phase_on_gpt_three_phase",
               "interfaceId": "module.driver.three_phase.requires.gpt_u",
-              "applicableSensorTypeId": "Vector Control with AFO sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless Adaptive Flux Observer",
               "properties": [
                 {
                   "propertyId": "module.driver.timer.gtior.custom_waveform_enable",
@@ -1977,7 +1977,7 @@
               "moduleId": "module.driver.timer_on_gpt",
               "parentModuleId": "module.driver.three_phase_on_gpt_three_phase",
               "interfaceId": "module.driver.three_phase.requires.gpt_v",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.driver.timer.adc_trigger",
@@ -2015,7 +2015,7 @@
               "moduleId": "module.driver.timer_on_gpt",
               "parentModuleId": "module.driver.three_phase_on_gpt_three_phase",
               "interfaceId": "module.driver.three_phase.requires.gpt_v",
-              "applicableSensorTypeId": "Vector Control with AFO sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless Adaptive Flux Observer",
               "properties": [
                 {
                   "propertyId": "module.driver.timer.adc_trigger",
@@ -2032,7 +2032,7 @@
             },
             {
               "moduleId": "module.middleware.motor_tuner_on_motor_tuner_pm",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_tuner.speed_ctrl_period",
@@ -2052,7 +2052,7 @@
             },
             {
               "moduleId": "module.middleware.motor_tuner_on_motor_tuner_pm",
-              "applicableSensorTypeId": "Vector Control with AFO sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless Adaptive Flux Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_tuner.speed_ctrl_period",
@@ -2062,7 +2062,7 @@
             },
             {
               "moduleId": "module.driver.timer_on_agt",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.driver.timer.period",
@@ -2082,7 +2082,7 @@
             },
             {
               "moduleId": "module.driver.timer_on_agt",
-              "applicableSensorTypeId": "Vector Control with AFO sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless Adaptive Flux Observer",
               "properties": [
                 {
                   "propertyId": "module.driver.timer.period",
@@ -2092,7 +2092,7 @@
             },
             {
               "moduleId": "module.middleware.motor_trajectory_on_motor_trajectory_linear",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_trajectory.cycle_time_sec",
@@ -2112,7 +2112,7 @@
             },
             {
               "moduleId": "module.middleware.motor_trajectory_on_motor_trajectory_linear",
-              "applicableSensorTypeId": "Vector Control with AFO sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless Adaptive Flux Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_trajectory.cycle_time_sec",
@@ -2130,7 +2130,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.f4_id_down_speed_rpm",
@@ -2150,7 +2150,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_afo",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with AFO sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless Adaptive Flux Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.name",
@@ -2298,7 +2298,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_bemf_hfi",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with HFI sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless HFI + BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.name",
@@ -2368,7 +2368,7 @@
             },
             {
               "moduleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_algorithm.f_current_omega",
@@ -2492,7 +2492,7 @@
             },
             {
               "moduleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
-              "applicableSensorTypeId": "Vector Control with AFO sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless Adaptive Flux Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_algorithm.f_current_omega",
@@ -2554,7 +2554,7 @@
             },
             {
               "moduleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
-              "applicableSensorTypeId": "Vector Control with HFI sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless HFI + BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_algorithm.f_current_omega",
@@ -2670,7 +2670,7 @@
             },
             {
               "moduleId": "module.driver.adc_on_adc_b",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.driver.adc.virtual_channel_1_scan_group",
@@ -2690,7 +2690,7 @@
             },
             {
               "moduleId": "module.driver.adc_on_adc_b",
-              "applicableSensorTypeId": "Vector Control with AFO sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless Adaptive Flux Observer",
               "properties": [
                 {
                   "propertyId": "module.driver.adc.virtual_channel_1_scan_group",
@@ -2700,7 +2700,7 @@
             },
             {
               "moduleId": "module.driver.adc_on_adc_b",
-              "applicableSensorTypeId": "Vector Control with HFI sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless HFI + BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.driver.adc.virtual_channel_1_scan_group",
@@ -2880,7 +2880,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.f4_id_down_speed_rpm",
@@ -2900,7 +2900,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_afo",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with AFO sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless Adaptive Flux Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.name",
@@ -3048,7 +3048,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_bemf_hfi",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with HFI sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless HFI + BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.name",
@@ -3118,7 +3118,7 @@
             },
             {
               "moduleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_algorithm.f_current_omega",
@@ -3242,7 +3242,7 @@
             },
             {
               "moduleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
-              "applicableSensorTypeId": "Vector Control with AFO sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless Adaptive Flux Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_algorithm.f_current_omega",
@@ -3304,7 +3304,7 @@
             },
             {
               "moduleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
-              "applicableSensorTypeId": "Vector Control with HFI sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless HFI + BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_algorithm.f_current_omega",
@@ -3420,7 +3420,7 @@
             },
             {
               "moduleId": "module.driver.adc_on_adc_b",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.driver.adc.sample_and_hold_enable_mask",
@@ -3450,7 +3450,7 @@
             },
             {
               "moduleId": "module.driver.adc_on_adc_b",
-              "applicableSensorTypeId": "Vector Control with AFO sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless Adaptive Flux Observer",
               "properties": [
                 {
                   "propertyId": "module.driver.adc.sample_and_hold_enable_mask",
@@ -3466,7 +3466,7 @@
             },
             {
               "moduleId": "module.driver.adc_on_adc_b",
-              "applicableSensorTypeId": "Vector Control with HFI sensors",
+              "applicableSensorTypeId": "Vector Control with Sensorless HFI + BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.driver.adc.sample_and_hold_enable_mask",
@@ -3641,20 +3641,20 @@
       ],
       "incompatibleSelections": [
         {
-          "sensorTypeId": "Vector Control with HFI sensors",
+          "sensorTypeId": "Vector Control with Sensorless HFI + BEMF Observer",
           "shuntTypeId": "1-Shunt"
         }
       ],
       "warnings": [
         {
           "when": {
-            "sensorTypeId": "Vector Control with HFI sensors"
+            "sensorTypeId": "Vector Control with Sensorless HFI + BEMF Observer"
           },
           "messageId": "ChangeControlMethodDialog_Warning_SalientMotor"
         },
         {
           "when": {
-            "sensorTypeId": "Vector Control with HFI sensors",
+            "sensorTypeId": "Vector Control with Sensorless HFI + BEMF Observer",
             "shuntTypeId": "3-Shunt"
           },
           "messageId": "ChangeControlMethodDialog_Warning_Test"
@@ -3675,7 +3675,7 @@
       },
       "deviceSensorTypes": [
         {
-          "sensorTypeId": "Sensorless Vector Control",
+          "sensorTypeId": "Vector Control with Sensorless BEMF Observer",
           "sensorModuleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
           "moduleConfigs": [
             {
@@ -3738,7 +3738,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.f4_id_down_speed_rpm",
@@ -3828,7 +3828,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc2",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "operation": "createOrUpdate",
               "properties": []
             },
@@ -4114,7 +4114,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.f4_id_down_speed_rpm",
@@ -4204,7 +4204,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc2",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "operation": "delete",
               "properties": []
             },
@@ -4359,7 +4359,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.f4_id_down_speed_rpm",
@@ -4449,7 +4449,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc2",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "operation": "delete",
               "properties": []
             },
@@ -4612,7 +4612,7 @@
       },
       "deviceSensorTypes": [
         {
-          "sensorTypeId": "Sensorless Vector Control",
+          "sensorTypeId": "Vector Control with Sensorless BEMF Observer",
           "sensorModuleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
           "moduleConfigs": [
             {
@@ -4675,7 +4675,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.f4_id_down_speed_rpm",
@@ -4769,7 +4769,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc2",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "operation": "createOrUpdate",
               "properties": []
             },
@@ -5064,7 +5064,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.f4_id_down_speed_rpm",
@@ -5158,7 +5158,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc2",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "operation": "delete",
               "properties": []
             },
@@ -5322,7 +5322,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.f4_id_down_speed_rpm",
@@ -5416,7 +5416,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc2",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "operation": "delete",
               "properties": []
             },
@@ -5588,7 +5588,7 @@
       },
       "deviceSensorTypes": [
         {
-          "sensorTypeId": "Sensorless Vector Control",
+          "sensorTypeId": "Vector Control with Sensorless BEMF Observer",
           "sensorModuleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
           "moduleConfigs": [
             {
@@ -5651,7 +5651,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.f4_id_down_speed_rpm",
@@ -5925,7 +5925,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.f4_id_down_speed_rpm",
@@ -6015,7 +6015,7 @@
               "moduleId": "module.driver.adc_on_adc_b",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.driver.adc.virtual_channel_0_data_is_unsigned",
@@ -6227,7 +6227,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_bemf",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.f4_id_down_speed_rpm",
@@ -6317,7 +6317,7 @@
               "moduleId": "module.driver.adc_on_adc_b",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc",
-              "applicableSensorTypeId": "Sensorless Vector Control",
+              "applicableSensorTypeId": "Vector Control with Sensorless BEMF Observer",
               "properties": [
                 {
                   "propertyId": "module.driver.adc.virtual_channel_0_data_is_unsigned",
