@@ -41,7 +41,7 @@
           ]
         },
         {
-          "sensorTypeId": "Vector Control with hall sensors",
+          "sensorTypeId": "Vector Control with Hall sensors",
           "sensorModuleId": "module.middleware.motor_sensor_on_motor_sensor_hall",
           "moduleConfigs": [
             {
@@ -105,7 +105,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_hall",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.u_port",
@@ -187,7 +187,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc2",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "createOrUpdate",
               "properties": []
             },
@@ -493,7 +493,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_hall",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.u_port",
@@ -575,7 +575,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc2",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "delete",
               "properties": []
             },
@@ -750,7 +750,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_hall",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.u_port",
@@ -832,7 +832,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc2",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "delete",
               "properties": []
             },
@@ -1014,7 +1014,7 @@
           ]
         },
         {
-          "sensorTypeId": "Vector Control with hall sensors",
+          "sensorTypeId": "Vector Control with Hall sensors",
           "sensorModuleId": "module.middleware.motor_sensor_on_motor_sensor_hall",
           "moduleConfigs": [
             {
@@ -1364,7 +1364,7 @@
             },
             {
               "moduleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_algorithm.pwm_carrier_period",
@@ -1570,7 +1570,7 @@
             },
             {
               "moduleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_hal_driver.shunt",
@@ -1681,7 +1681,7 @@
             },
             {
               "moduleId": "module.driver.adc_on_adc_b",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.driver.adc.scan_end_ipl_group_0",
@@ -1845,7 +1845,7 @@
             },
             {
               "moduleId": "module.driver.three_phase_on_gpt_three_phase",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.driver.three_phase.mode",
@@ -1909,7 +1909,7 @@
               "moduleId": "module.driver.timer_on_gpt",
               "parentModuleId": "module.driver.three_phase_on_gpt_three_phase",
               "interfaceId": "module.driver.three_phase.requires.gpt_u",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.driver.timer.gtior.custom_waveform_enable",
@@ -1996,7 +1996,7 @@
               "moduleId": "module.driver.timer_on_gpt",
               "parentModuleId": "module.driver.three_phase_on_gpt_three_phase",
               "interfaceId": "module.driver.three_phase.requires.gpt_v",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.driver.timer.adc_trigger",
@@ -2042,7 +2042,7 @@
             },
             {
               "moduleId": "module.middleware.motor_tuner_on_motor_tuner_pm",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_tuner.speed_ctrl_period",
@@ -2072,7 +2072,7 @@
             },
             {
               "moduleId": "module.driver.timer_on_agt",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.driver.timer.period",
@@ -2102,7 +2102,7 @@
             },
             {
               "moduleId": "module.middleware.motor_trajectory_on_motor_trajectory_linear",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_trajectory.cycle_time_sec",
@@ -2430,7 +2430,7 @@
             },
             {
               "moduleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_algorithm.f_current_omega",
@@ -2680,7 +2680,7 @@
             },
             {
               "moduleId": "module.driver.adc_on_adc_b",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.driver.adc.virtual_channel_1_scan_group",
@@ -3180,7 +3180,7 @@
             },
             {
               "moduleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_algorithm.f_current_omega",
@@ -3435,7 +3435,7 @@
             },
             {
               "moduleId": "module.driver.adc_on_adc_b",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.driver.adc.sample_and_hold_enable_mask",
@@ -3702,7 +3702,7 @@
           ]
         },
         {
-          "sensorTypeId": "Vector Control with hall sensors",
+          "sensorTypeId": "Vector Control with Hall sensors",
           "sensorModuleId": "module.middleware.motor_sensor_on_motor_sensor_hall",
           "moduleConfigs": [
             {
@@ -3758,7 +3758,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_hall",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.u_port",
@@ -3836,7 +3836,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc2",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "createOrUpdate",
               "properties": []
             },
@@ -4134,7 +4134,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_hall",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.u_port",
@@ -4212,7 +4212,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc2",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "delete",
               "properties": []
             },
@@ -4379,7 +4379,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_hall",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.u_port",
@@ -4457,7 +4457,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc2",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "delete",
               "properties": []
             },
@@ -4639,7 +4639,7 @@
           ]
         },
         {
-          "sensorTypeId": "Vector Control with hall sensors",
+          "sensorTypeId": "Vector Control with Hall sensors",
           "sensorModuleId": "module.middleware.motor_sensor_on_motor_sensor_hall",
           "moduleConfigs": [
             {
@@ -4695,7 +4695,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_hall",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.u_port",
@@ -4777,7 +4777,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc2",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "createOrUpdate",
               "properties": []
             },
@@ -5084,7 +5084,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_hall",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.u_port",
@@ -5166,7 +5166,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc2",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "delete",
               "properties": []
             },
@@ -5342,7 +5342,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_hall",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.u_port",
@@ -5424,7 +5424,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc2",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "delete",
               "properties": []
             },
@@ -5615,7 +5615,7 @@
           ]
         },
         {
-          "sensorTypeId": "Vector Control with hall sensors",
+          "sensorTypeId": "Vector Control with Hall sensors",
           "sensorModuleId": "module.middleware.motor_sensor_on_motor_sensor_hall",
           "moduleConfigs": [
             {
@@ -5671,7 +5671,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_hall",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.u_port",
@@ -5945,7 +5945,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_hall",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.u_port",
@@ -6035,7 +6035,7 @@
               "moduleId": "module.driver.adc_on_adc_b",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.driver.adc.virtual_channel_0_data_is_unsigned",
@@ -6247,7 +6247,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_hall",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.u_port",
@@ -6337,7 +6337,7 @@
               "moduleId": "module.driver.adc_on_adc_b",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.driver.adc.virtual_channel_0_data_is_unsigned",
