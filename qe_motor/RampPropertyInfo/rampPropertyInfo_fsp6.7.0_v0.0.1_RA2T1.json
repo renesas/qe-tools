@@ -40,7 +40,7 @@
           ]
         },
         {
-          "sensorTypeId": "Vector Control with hall sensors",
+          "sensorTypeId": "Vector Control with Hall sensors",
           "sensorModuleId": "module.middleware.motor_sensor_on_motor_sensor_hall_fixed",
           "moduleConfigs": [
             {
@@ -164,7 +164,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_hall_fixed",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc_fixed",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.name",
@@ -290,7 +290,7 @@
               "moduleId": "module.middleware.motor_hal_driver_shared_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.motor_hal_driver_shared_adc",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "createOrUpdate",
               "properties": []
             },
@@ -317,7 +317,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_shared_adc",
               "interfaceId": "module.middleware.motor_hal_driver_shared_adc.requires.adc",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "createOrUpdate",
               "properties": []
             },
@@ -456,7 +456,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_shared_adc",
               "interfaceId": "module.middleware.motor_hal_driver_shared_adc.requires.secondary_adc",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "createOrUpdate",
               "properties": []
             },
@@ -595,7 +595,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "delete",
               "properties": []
             },
@@ -615,7 +615,7 @@
             },
             {
               "moduleId": "module.driver.three_phase_on_gpt_three_phase",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.driver.three_phase.mode",
@@ -670,7 +670,7 @@
               "moduleId": "module.driver.timer_on_gpt",
               "parentModuleId": "module.driver.three_phase_on_gpt_three_phase",
               "interfaceId": "module.driver.three_phase.requires.gpt_u",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.driver.timer.ipl",
@@ -812,7 +812,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_hall_fixed",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc_fixed",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.name",
@@ -938,7 +938,7 @@
               "moduleId": "module.middleware.motor_hal_driver_shared_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.motor_hal_driver_shared_adc",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "delete",
               "properties": []
             },
@@ -954,7 +954,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_shared_adc",
               "interfaceId": "module.middleware.motor_hal_driver_shared_adc.requires.adc",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "delete",
               "properties": []
             },
@@ -970,7 +970,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_shared_adc",
               "interfaceId": "module.middleware.motor_hal_driver_shared_adc.requires.secondary_adc",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "delete",
               "properties": []
             },
@@ -986,7 +986,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "createOrUpdate",
               "properties": []
             },
@@ -1271,7 +1271,7 @@
               "moduleId": "module.middleware.motor_sensor_on_motor_sensor_hall_fixed",
               "parentModuleId": "module.middleware.motor_algorithm_on_motor_pm_foc_fixed",
               "interfaceId": "module.middleware.motor_algorithm.requires.sensor1",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "properties": [
                 {
                   "propertyId": "module.middleware.motor_sensor.name",
@@ -1397,7 +1397,7 @@
               "moduleId": "module.middleware.motor_hal_driver_shared_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.motor_hal_driver_shared_adc",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "delete",
               "properties": []
             },
@@ -1413,7 +1413,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_shared_adc",
               "interfaceId": "module.middleware.motor_hal_driver_shared_adc.requires.adc",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "delete",
               "properties": []
             },
@@ -1429,7 +1429,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_shared_adc",
               "interfaceId": "module.middleware.motor_hal_driver_shared_adc.requires.secondary_adc",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "delete",
               "properties": []
             },
@@ -1445,7 +1445,7 @@
               "moduleId": "module.driver.adc_on_adc",
               "parentModuleId": "module.middleware.motor_hal_driver_on_motor_hal_driver",
               "interfaceId": "module.middleware.motor_hal_driver.requires.adc",
-              "applicableSensorTypeId": "Vector Control with hall sensors",
+              "applicableSensorTypeId": "Vector Control with Hall sensors",
               "operation": "createOrUpdate",
               "properties": []
             },
