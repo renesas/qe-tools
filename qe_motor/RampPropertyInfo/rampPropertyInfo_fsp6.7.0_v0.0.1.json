@@ -3651,13 +3651,6 @@
             "sensorTypeId": "Vector Control with Sensorless HFI + BEMF Observer"
           },
           "messageId": "ChangeControlMethodDialog_Warning_SalientMotor"
-        },
-        {
-          "when": {
-            "sensorTypeId": "Vector Control with Sensorless HFI + BEMF Observer",
-            "shuntTypeId": "3-Shunt"
-          },
-          "messageId": "ChangeControlMethodDialog_Warning_Test"
         }
       ]
     },
