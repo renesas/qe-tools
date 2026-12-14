@@ -22,8 +22,7 @@ Arguments (flags, same style as changeControlMethodRampProject.py):
   --variant_model_header  path to ramp_variant_model.h
   --registry_header       path to ramp_instance_registry.h
   --out_dir               directory to write the generated files into
-  --variant_template      path to the template of ramp_variant_config.h
-  --registry_template     path to the template of ramp_instance_registry.c
+  --template_dir          folder holding the file templates (resources/python/templates)
 
 Exit code = value of the last expression of this script (read by EaseScriptUtil):
   0  success
@@ -611,12 +610,12 @@ def render_registry_entries(motors, enums):
 
 
 # --------------------------------------------------------------------------------------
-# File templates: plain text files given by --variant_template and --registry_template,
-# rendered with string.Template, so the C braces need no escaping. Placeholders are written
-# ${name}; a literal '$' is not allowed. QE chooses the template matching the schema version
-# of the project, so it must provide the placeholders the renderer below fills in.
+# File templates: plain text files in --template_dir, rendered with string.Template, so the
+# C braces need no escaping. Placeholders are written ${name}; a literal '$' is not allowed.
+# There is one template file per schema major version (see the renderer tables below).
 # --------------------------------------------------------------------------------------
-def load_template(path):
+def load_template(template_dir, file_name):
+    path = os.path.join(template_dir, file_name)
     if not os.path.isfile(path):
         raise GenerationError(EXIT_FAIL, "template not found: " + path)
     # text mode: CRLF in the file (e.g. git autocrlf) is read as LF
@@ -649,10 +648,12 @@ def render_instance_registry_v1(template, motors, enums):
 
 # Renderer tables, keyed by the schema MAJOR version read from the project's headers.
 # "schema" is the (major, minor) the renderer was written for; it is what ends up in the
-# GEN_*_SCHEMA_VERSION_* macros.
+# GEN_*_SCHEMA_VERSION_* macros. "template" is the file name inside --template_dir.
 VARIANT_RENDERERS = {1: {"schema": (1, 0),
+                         "template": "ramp_variant_config.h.v1.tmpl",
                          "render": render_variant_config_v1}}
 REGISTRY_RENDERERS = {1: {"schema": (1, 0),
+                          "template": "ramp_instance_registry.c.v1.tmpl",
                           "render": render_instance_registry_v1}}
 
 
@@ -688,12 +689,10 @@ def main():
     variant_header = get_arg("--variant_model_header")
     registry_header = get_arg("--registry_header")
     out_dir = get_arg("--out_dir")
-    variant_template_path = get_arg("--variant_template")
-    registry_template_path = get_arg("--registry_template")
+    template_dir = get_arg("--template_dir")
     for flag, value in (("--config_xml", config_xml), ("--variant_model_header", variant_header),
                         ("--registry_header", registry_header), ("--out_dir", out_dir),
-                        ("--variant_template", variant_template_path),
-                        ("--registry_template", registry_template_path)):
+                        ("--template_dir", template_dir)):
         if not value:
             raise GenerationError(EXIT_FAIL, "argument %s is missing" % flag)
 
@@ -748,8 +747,8 @@ def main():
 
     variant_entry = VARIANT_RENDERERS[variant_major]
     registry_entry = REGISTRY_RENDERERS[registry_major]
-    variant_template = load_template(variant_template_path)
-    registry_template = load_template(registry_template_path)
+    variant_template = load_template(template_dir, variant_entry["template"])
+    registry_template = load_template(template_dir, registry_entry["template"])
     contents = {
         "ramp_variant_config.h": variant_entry["render"](variant_template, motors, enums,
                                                          variant_entry["schema"], registry_entry["schema"]),
