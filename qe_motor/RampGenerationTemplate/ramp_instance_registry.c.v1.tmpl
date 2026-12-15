@@ -28,7 +28,7 @@ ${user_cfg_globals}
  *
  * One entry per motor-control instance discovered in configuration.xml.
  */
-ramp_motor_instance_t g_ramp_motor_instances[MOTOR_COUNT] =
+volatile ramp_motor_instance_t g_ramp_motor_instances[MOTOR_COUNT] =
 {
 ${registry_entries}
 };
