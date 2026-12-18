@@ -33,7 +33,7 @@
             "module.middleware.motor_sensor_on_motor_sensor_bemf_fixed",
             "module.middleware.motor_sensor_on_motor_sensor_hall_fixed"
           ],
-          "propertyInfoUrl": "https://raw.githubusercontent.com/renesas/qe-tools/refs/heads/main/qe_motor/RampPropertyInfo/rampPropertyInfo_fsp6.7.0_v0.0.1_RA2T1.json",
+          "propertyInfoUrl": "https://raw.githubusercontent.com/renesas/qe-tools/refs/heads/main/qe_motor/RampPropertyInfo/rampPropertyInfo_fsp6.7.0_v0.0.1_RA2T1_v002.json",
           "scriptUrl": "https://raw.githubusercontent.com/renesas/qe-tools/refs/heads/main/qe_motor/RampPythonScript/changeControlMethodRampProject_v0.0.2.py"
         }
       ]
