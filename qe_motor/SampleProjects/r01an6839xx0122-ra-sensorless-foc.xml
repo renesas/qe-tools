@@ -4,7 +4,7 @@
 	<Category en="Vector control" jp="ベクトル制御" />
 	<SensorType en="Sensorless feedback" jp="センサレスフィードバック" />
 	<ControlType en="Vector control" jp="ベクトル制御" />
-	<ZipDownloadUrl>/document/scd/sensorless-vector-control-permanent-magnet-synchronous-motor-mckmcb-ra-family-sample-code/r01an6839xx0122-ra-sensorless-foc.zip</ZipDownloadUrl>
+	<ZipDownloadUrl>https://raw.githubusercontent.com/renesas/qe-tools/main/qe_motor/SamplePackages/r01an6839xx0122-ra-sensorless-foc.zip</ZipDownloadUrl>
 	<Date>2026-06-30</Date>
 	<SampleProject>
 		<DeviceName>RA4T1</DeviceName>
