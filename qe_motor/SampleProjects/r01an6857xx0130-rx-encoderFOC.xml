@@ -4,7 +4,7 @@
 	<Category en="Vector control" jp="ベクトル制御" />
 	<SensorType en="Encoder feedback" jp="エンコーダ―フィードバック" />
 	<ControlType en="Vector control" jp="ベクトル制御" />
-	<ZipDownloadUrl>/document/scd/vector-control-permanent-magnet-synchronous-motor-encoder-mck/r01an6857xx0130-rx-encoderFOC.zip</ZipDownloadUrl>
+	<ZipDownloadUrl>https://raw.githubusercontent.com/renesas/qe-tools/main/qe_motor/SamplePackages/r01an6857xx0130-rx-encoderFOC.zip</ZipDownloadUrl>
 	<Date>2026-06-30</Date>
 	<SampleProject>
 		<DeviceName>RX14T</DeviceName>
