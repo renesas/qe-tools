@@ -4,7 +4,7 @@
 	<Category en="Vector control" jp="ベクトル制御" />
 	<SensorType en="Sensorless feedback" jp="センサレスフィードバック" />
 	<ControlType en="Vector control" jp="ベクトル制御" />
-	<ZipDownloadUrl>/document/scd/sensorless-vector-control-permanent-magnet-synchronous-motor-mckmcb-rx-family/r01an8127xx0100-rx-sensorless-foc.zip</ZipDownloadUrl>
+	<ZipDownloadUrl>https://raw.githubusercontent.com/renesas/qe-tools/main/qe_motor/SamplePackages/r01an8127xx0100-rx-sensorless-foc.zip</ZipDownloadUrl>
 	<Date>2026-06-30</Date>
 	<SampleProject>
 		<DeviceName>RX74M</DeviceName>
